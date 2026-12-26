@@ -3,7 +3,7 @@ import { limitToFirst, orderByKey, ref, query, get } from "firebase/database";
 import { db } from "src/firebaseConfig";
 import { Teacher, TeacherType } from "src/types";
 
-const PAGE_SIZE = Number(2);
+const PAGE_SIZE = Number(5);
 
 interface IThunkReturn {
   items: Teacher[];
