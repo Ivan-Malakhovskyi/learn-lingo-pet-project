@@ -1,6 +1,4 @@
-import { useEffect, FC } from "react";
-import { fetchTeachers } from "src/redux/teachers/operations";
-import { useAppDispatch } from "src/redux/store";
+import { FC } from "react";
 import { TeachersList } from "../TeachersList";
 import {
   Container,
@@ -9,12 +7,6 @@ import {
 import { Filters } from "../Filters";
 
 const TeachersPage: FC = () => {
-  const dispatch = useAppDispatch();
-
-  useEffect(() => {
-    dispatch(fetchTeachers());
-  }, [dispatch]);
-
   return (
     <>
       <SectionFormContainer>

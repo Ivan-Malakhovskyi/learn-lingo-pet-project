@@ -9,3 +9,5 @@ export const selectIsLoading = (state: TInitStateTypes) =>
   state.teachers.isLoading;
 
 export const selectError = (state: TInitStateTypes) => state.teachers.isError;
+
+export const selectHasMore = (state: TInitStateTypes) => state.teachers.hasMore;

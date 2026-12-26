@@ -33,11 +33,12 @@ export type TAuthType = {
 };
 
 export type TeacherType = {
-  items: Teacher[] | any;
+  items: Teacher[];
   favorites: Teacher[];
   isLoading: boolean;
   isFavorite: boolean;
   isError: null | unknown;
+  hasMore: boolean;
 };
 
 export type TeacherFilterType = {

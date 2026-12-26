@@ -16,7 +16,7 @@ import {
 
 import empty from "/icons/no-data.svg";
 
-import { Teacher } from "../../types";
+import { Teacher } from "src/types";
 
 const Favorites: FC = () => {
   const [showModal, setShowModal] = useState(false);

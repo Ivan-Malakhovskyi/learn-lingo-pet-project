@@ -26,6 +26,10 @@ const firebaseConfig = {
 };
 
 // Initialize Firebase
+// const app = initializeApp(firebaseConfig);
+// const db = getDatabase(app);
+// const auth = getAuth(app);
+// export { db, app, auth };
 const app = initializeApp(firebaseConfig);
 const db = getDatabase(app);
 const auth = getAuth(app);

@@ -11,6 +11,7 @@ const initialState: TeacherType = {
   isLoading: false,
   isFavorite: false,
   isError: null,
+  hasMore: true,
 };
 
 const teachersSlice = createSlice({
@@ -27,11 +28,18 @@ const teachersSlice = createSlice({
     },
   },
   extraReducers: builder => {
-    builder.addCase(fetchTeachers.fulfilled, (state, action) => {
-      state.items = action.payload;
-      state.isLoading = false;
-      state.isError = null;
-    });
+    builder.addCase(
+      fetchTeachers.fulfilled,
+      (
+        state,
+        action: PayloadAction<{ items: Teacher[]; hasMore: boolean }>,
+      ) => {
+        state.items = action.payload.items;
+        state.hasMore = action.payload.hasMore;
+        state.isLoading = false;
+        state.isError = null;
+      },
+    );
     builder.addCase(fetchTeachers.pending, state => {
       state.isLoading = true;
       state.isError = null;
