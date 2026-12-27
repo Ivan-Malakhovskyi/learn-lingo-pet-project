@@ -67,21 +67,21 @@ export const TeachersList: FC = () => {
       {isLoading && !hasMore && <Loader />}
 
       <TeachersListWrapper>
-        <ul>
-          {filteredTeachers.length > 0
-            ? filteredTeachers.map(teacher => (
-                <TeachersListItem
-                  close={toggleModal}
-                  key={teacher.id}
-                  teacher={teacher}
-                />
-              ))
-            : !isLoading && (
-                <EmptyTopic>
-                  No teachers found, try change filters 😢
-                </EmptyTopic>
-              )}
-        </ul>
+        {filteredTeachers.length > 0 && (
+          <ul>
+            {filteredTeachers.map(teacher => (
+              <TeachersListItem
+                close={toggleModal}
+                key={teacher.id}
+                teacher={teacher}
+              />
+            ))}
+          </ul>
+        )}
+
+        {!isLoading && filterSet && (
+          <EmptyTopic>No teachers found, try change filters 😢</EmptyTopic>
+        )}
 
         {showLoadMoreBtn && (
           <LoadMoreBtn handleLoad={loadMore} loading={isLoading} />

@@ -2,6 +2,7 @@ import { FC, Suspense } from "react";
 import { Outlet } from "react-router-dom";
 import { Header } from "../Header";
 import { Loader } from "../Loader";
+import { BtnToTop } from "../BtnToTop";
 
 export const SharedLayout: FC = () => {
   return (
@@ -13,6 +14,8 @@ export const SharedLayout: FC = () => {
           <Outlet />
         </main>
       </Suspense>
+
+      <BtnToTop />
     </>
   );
 };
