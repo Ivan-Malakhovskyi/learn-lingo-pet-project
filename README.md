@@ -79,3 +79,5 @@ and pricing $.**
 
 -- **Add the ability to switch between six application themes: Gray, Peach,
 Rose, Blue, Sage, and Yellow.**
+
+-- **Add button for scroll to the top page**
